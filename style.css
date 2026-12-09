@@ -1,3 +1,5 @@
+[css-align-items="center"] { align-items: center; }
+
 [css-border-bottom="1px solid gray"] { border-bottom: 1px solid gray; }
 
 [css-font-family="Arial"] { font-family: Arial; }
@@ -11,6 +13,10 @@
 [css-font-weight="bolder"] { font-weight: bolder; }
 
 [css-font-weight="bolder"] { font-weight: bolder; }
+
+[css-gap="5px"] { gap: 5px; }
+
+[css-height="30px"] { height: 30px; }
 
 [css-line-height="50px"] { line-height: 50px; }
 
@@ -29,6 +35,8 @@
 [css-padding="0 50px"] { padding: 0px 50px; }
 
 [css-padding="20px 50px"] { padding: 20px 50px; }
+
+[css-text-align="center"] { text-align: center; }
 
 [css-width="30px"] { width: 30px; }
 
