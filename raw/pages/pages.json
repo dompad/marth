@@ -18,5 +18,15 @@
         "slug": "/shop",
         "title": "Shop",
         "visibility": false
+    },
+    {
+        "main": true,
+        "noindex": false,
+        "page": "page.lookbook.html",
+        "pages": false,
+        "popup": true,
+        "slug": "/lookbook",
+        "title": "Lookbookk",
+        "visibility": false
     }
 ]
