@@ -8,5 +8,15 @@
         "slug": "/",
         "title": "Home",
         "visibility": false
+    },
+    {
+        "main": true,
+        "noindex": false,
+        "page": "page.shop.html",
+        "pages": false,
+        "popup": true,
+        "slug": "/shop",
+        "title": "Shop",
+        "visibility": false
     }
 ]
