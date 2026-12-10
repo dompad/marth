@@ -1,5 +1,21 @@
 {
-  "description": "Discover a curated collection of products designed to inspire your style and elevate your everyday life. Explore our latest arrivals, browse seasonal collections, and find inspiration in our lookbook featuring handpicked styles and creative combinations. Shop the latest trends and bring your favorite looks to life.",
-  "name": "Marth",
-  "short_name": "marth"
+    "description": "Discover a curated collection of products designed to inspire your style and elevate your everyday life. Explore our latest arrivals, browse seasonal collections, and find inspiration in our lookbook featuring handpicked styles and creative combinations. Shop the latest trends and bring your favorite looks to life.",
+    "name": "Marth",
+    "short_name": "marth",
+    "icons": [
+        {
+            "src": "/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "display": "standalone",
+    "orientation": "default"
 }
