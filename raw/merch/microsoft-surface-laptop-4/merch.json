@@ -16,5 +16,20 @@
         "about": [],
         "dimensions": [],
         "slug": "microsoft-surface-laptop-4"
+    },
+    {
+        "description": "",
+        "title": "Microsoft Surface Laptop 4",
+        "category": "Computers",
+        "images": [
+            "/raw/merch/microsoft-surface-laptop-4/image.0.webp"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "300"
+        },
+        "dimensions": [],
+        "slug": "microsoft-surface-laptop-4"
     }
 ]

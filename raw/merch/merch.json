@@ -8,6 +8,9 @@
         ],
         "details": {},
         "about": [],
+        "pricing": {
+            "ListPrice": "300"
+        },
         "dimensions": [],
         "slug": "microsoft-surface-laptop-4"
     }
