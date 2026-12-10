@@ -1,8 +1,14 @@
 [
     {
+        "description": "",
+        "title": "Microsoft Surface Laptop 4",
         "category": "Computers",
+        "images": [
+            "/raw/merch/microsoft-surface-laptop-4/image.0.webp"
+        ],
+        "details": {},
+        "about": [],
         "dimensions": [],
-        "slug": "microsoft-surface-laptop-4",
-        "title": "Microsoft Surface Laptop 4"
+        "slug": "microsoft-surface-laptop-4"
     }
 ]
