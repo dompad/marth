@@ -1,5 +1,7 @@
 [css-align-items="center"] { align-items: center; }
 
+[css-align-items="center"] { align-items: center; }
+
 [css-border-bottom="1px solid gray"] { border-bottom: 1px solid gray; }
 
 [css-font-family="Arial"] { font-family: Arial; }
@@ -15,6 +17,10 @@
 [css-font-weight="bolder"] { font-weight: bolder; }
 
 [css-gap="5px"] { gap: 5px; }
+
+[css-gap="5px"] { gap: 5px; }
+
+[css-height="30px"] { height: 30px; }
 
 [css-height="30px"] { height: 30px; }
 
