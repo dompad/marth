@@ -17,3 +17,7 @@
 [css-padding="100px 50px"] { padding: 100px 50px; }
 
 [css-width="100%"] { width: 100%; }
+
+@media screen and (max-width: 960px) {
+  [css-dw960px-grid-template-columns="repeat(2, minmax(0, 1fr))"] { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+}
