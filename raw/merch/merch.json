@@ -15,9 +15,30 @@
         "slug": "microsoft-surface-laptop-4"
     },
     {
+        "description": "Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+        "title": "Beats Solo 4",
         "category": "Electronics",
+        "images": [
+            "/raw/merch/beats-solo-4/image.0.avif"
+        ],
+        "details": {},
+        "about": [
+            "SOUND THAT LASTS ALL DAY: The custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound, refined and retuned for a wider range than earlier Solo generations.",
+            "SOUND THAT MOVES WITH YOU: Personalized Spatial Audio with dynamic head tracking puts you inside movies and music on Apple platforms, calibrated to your individual ear shape and fit.",
+            "BUILT TO FIT AND STAY SECURE: The flex-grip headband and adjustable, ergonomically angled earcups give you a stable fit that holds through a workout and all-day wear",
+            "CUSHIONS THAT HOLD UP: UltraPlush ear cushions are engineered for long listening sessions and daily wear, soft enough for lasting comfort and durable enough for everyday use.",
+            "50 HOURS. CHARGE ONCE A WEEK, MAYBE LESS: Up to 50 hours of battery life, category-leading for an on-ear headphone.",
+            "FORGOT TO CHARGE? 10 MINUTES SAVES THE DAY: Fast Fuel gives you up to 5 hours of playback from a 10-minute charge. Plenty for a flight, a workout, or a commute.",
+            "LOSSLESS AUDIO, NO BLUETOOTH REQUIRED: Connect via USB-C for high-resolution lossless audio, a level of detail standard Bluetooth can't carry. The included 3.5 mm cable works too, and uses no battery power at all.",
+            "WORKS WITH EVERYTHING, EFFORTLESSLY: One-touch pairing on both iOS and Android, with full functionality on either platform.",
+            "CLEAR CALLS, EVEN WHEN IT'S LOUD: Two digital beam-forming microphones, trained on over 7,000 hours of noisy environments, isolate your voice for calls that hold up anywhere.",
+            "STAYS CONNECTED ACROSS THE ROOM: Class 1 Bluetooth delivers a strong, long-range signal so you can move freely without losing the connection."
+        ],
+        "pricing": {
+            "ListPrice": "199.95",
+            "SalePrice": "129.95"
+        },
         "dimensions": [],
-        "slug": "beats-solo-4",
-        "title": "Beats Solo 4"
+        "slug": "beats-solo-4"
     }
 ]
