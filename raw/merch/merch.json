@@ -119,9 +119,18 @@
         "slug": "canon-rebel-eos-t3i"
     },
     {
+        "description": "",
+        "title": "Adidas Originals Stan Smith Sneakers",
         "category": "Clothing, Shoes & Jewelry",
+        "images": [
+            "/raw/merch/adidas-originals-stan-smith-sneakers/image.0.avif"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "100.00"
+        },
         "dimensions": [],
-        "slug": "adidas-originals-stan-smith-sneakers",
-        "title": "Adidas Originals Stan Smith Sneakers"
+        "slug": "adidas-originals-stan-smith-sneakers"
     }
 ]
