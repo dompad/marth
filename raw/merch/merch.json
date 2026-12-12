@@ -57,9 +57,18 @@
         "slug": "harem-pants"
     },
     {
+        "description": "",
+        "title": "Nike Air Force 1",
         "category": "Clothing, Shoes & Jewelry",
+        "images": [
+            "/raw/merch/nike-air-force-1/image.0.avif"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "120.00"
+        },
         "dimensions": [],
-        "slug": "nike-air-force-1",
-        "title": "Nike Air Force 1"
+        "slug": "nike-air-force-1"
     }
 ]
