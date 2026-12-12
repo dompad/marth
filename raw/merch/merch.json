@@ -88,9 +88,18 @@
         "slug": "rayban-wayfarer-sunglasses"
     },
     {
+        "description": "",
+        "title": "Women's Road Bike",
         "category": "Sports & Outdoors",
+        "images": [
+            "/raw/merch/womens-road-bike/image.0.avif"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "600.00"
+        },
         "dimensions": [],
-        "slug": "womens-road-bike",
-        "title": "Women's Road Bike"
+        "slug": "womens-road-bike"
     }
 ]
