@@ -4,5 +4,21 @@
         "dimensions": [],
         "slug": "canon-rebel-eos-t3i",
         "title": "Canon Rebel EOS t3i"
+    },
+    {
+        "description": "",
+        "title": "Canon Rebel EOS t3i",
+        "category": "Electronics",
+        "images": [
+            "/raw/merch/canon-rebel-eos-t3i/image.0.avif"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "599.00",
+            "SalePrice": "304.00"
+        },
+        "dimensions": [],
+        "slug": "canon-rebel-eos-t3i"
     }
 ]
