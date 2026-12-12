@@ -42,9 +42,18 @@
         "slug": "beats-solo-4"
     },
     {
+        "description": "",
+        "title": "Harem Pants",
         "category": "Clothing, Shoes & Jewelry",
+        "images": [
+            "/raw/merch/harem-pants/image.0.avif"
+        ],
+        "details": {},
+        "about": [],
+        "pricing": {
+            "ListPrice": "40.00"
+        },
         "dimensions": [],
-        "slug": "harem-pants",
-        "title": "Harem Pants"
+        "slug": "harem-pants"
     }
 ]
