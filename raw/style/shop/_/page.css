@@ -1,0 +1,29 @@
+[css-aspect-ratio="1 / 1"] { aspect-ratio: 1 / 1; }
+
+[css-display="grid"] { display: grid; }
+
+[css-flex-direction="column"] { flex-direction: column; }
+
+[css-font-size="18px"] { font-size: 18px; }
+
+[css-font-weight="bolder"] { font-weight: bolder; }
+
+[css-gap="10px"] { gap: 10px; }
+
+[css-gap="20px"] { gap: 20px; }
+
+[css-gap="50px"] { gap: 50px; }
+
+[css-grid-template-columns="repeat(2, minmax(0, 1fr))"] { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+
+[css-grid-template-columns="repeat(4, minmax(0, 1fr))"] { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+
+[css-width="100%"] { width: 100%; }
+
+@media screen and (max-width: 960px) {
+  [css-dw960px-grid-template-columns="repeat(2, minmax(0, 1fr))"] { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+}
+
+@media screen and (max-width: 768px) {
+  [css-dw768px-grid-template-columns="repeat(1, minmax(0, 1fr))"] { grid-template-columns: repeat(1, minmax(0px, 1fr)); }
+}
